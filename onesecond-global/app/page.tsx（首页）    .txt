@@ -1,0 +1,39 @@
+'use client';
+
+import { useState } from 'react';
+
+ enfin export default function Home() {
+  const [start, setStart] = useState(false);
+
+  return (
+    <main className="min-h-screen flex flex-col items-center justify-center p-8 text-center">
+      {!start ? (
+        <>
+          <h1 className="text-5xl md:text-7xl font-bold mb-12 leading-tight">
+            把你最真实的这一秒<br />献给十字架
+          </h1>
+          <button
+            onClick={() => setStart(true)}
+            className="bg-red-600 hover:bg-red-700 text-white text-4xl px-20 py-12 rounded-full animate-pulse shadow-2xl"
+          >
+            献上我的这一秒
+          </button>
+          <p className="mt-16 text-xl text-gray-400 max-w-2xl leading-relaxed">
+            不要表演，不要隐藏。<br />上帝已经看见了，祂仍爱你。
+          </p>
+        </>
+      ) : (
+        <div>
+          <h2 className="text-9xl font-bold animate-pulse text-red-600">3</h2>
+          <p className="text-3xl mt-8">倒计时后开始录制…</p>
+          <button
+            onClick={() => window.location.href = '/success'}
+            className="mt-12 bg-red-600 text-white px-16 py-10 text-3xl rounded-full"
+          >
+            提交这一秒
+          </button>
+        </div>
+      )}
+    </main>
+  );
+}

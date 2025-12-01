@@ -1,0 +1,21 @@
+export default function Success() {
+  return (
+    <main className="min-h-screen flex flex-col items-center justify-center p-8 text-center">
+      <h1 className="text-5xl md:text-7xl font-bold mb-12 leading-tight">
+        在你按下提交的这一秒，<br />
+        耶稣在2000年前的这一秒<br />
+        已经为你死了。
+      </h1>
+      <p className="text-2xl md:text-3xl text-gray-300 max-w-4xl leading-relaxed mb-20">
+        你的软弱、你的罪、你的眼泪，<br />
+        在这一秒，与全世界一起被赎回了。
+      </p>
+      <a
+        href="https://www.youtube.com/@hongpingministries4168"
+        className="bg-red-600 hover:bg-red-700 text-white text-3xl px-16 py-10 rounded-full shadow-2xl"
+      >
+        我愿意接受耶稣作我的救主
+      </a>
+    </main>
+  );
+}
